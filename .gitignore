@@ -1,0 +1,10 @@
+.venv/
+.venv-linux/
+.venv-wsl*/
+.tools/
+.python/
+.uv-cache-linux/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+*.sqlite
